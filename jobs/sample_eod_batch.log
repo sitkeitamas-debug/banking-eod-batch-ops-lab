@@ -1,0 +1,8 @@
+2026-12-14 22:00:01 [INFO] JOB=EOD_FX_RATES | status=COMPLETED | duration=12s | records=48
+2026-12-14 22:00:15 [INFO] JOB=EOD_LOAN_ACCRUAL | status=COMPLETED | duration=45s | records=12450
+2026-12-14 22:01:05 [WARN] JOB=EOD_SEPA_CLEARING | status=SLOW | duration=310s | threshold=180s | records=8320
+2026-12-14 22:06:20 [ERROR] JOB=EOD_CARD_SETTLEMENT | status=FAILED | duration=95s | code=ERR_BATCH_TIMEOUT | retry=1
+2026-12-14 22:08:05 [INFO] JOB=EOD_CARD_SETTLEMENT | status=COMPLETED | duration=88s | retry_success=1 | records=19400
+2026-12-14 22:09:40 [ERROR] JOB=EOD_DIRECT_DEBIT | status=FAILED | duration=64s | code=ERR_LOCK_WAIT | affected=312
+2026-12-14 22:11:12 [CRITICAL] JOB=EOD_ACCOUNT_STATEMENTS | status=FAILED | duration=140s | code=ERR_STORAGE_FULL | node=batch-node-01
+2026-12-14 22:12:30 [INFO] JOB=EOD_NOTIFICATIONS | status=COMPLETED | duration=19s | records=15200
